@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Food Details | Canteen Menu</title>
+
+
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/AddToMenu.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css">
+     <script src="https://cdn.tailwindcss.com"></script>
+   
+
+</head>
+<body>
+
+<!-- Navigation -->
+  <main>
+   <nav class="navbar"  style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+  " >
+  
+  <!-- Hamburger Icon -->
+  <div class="menu-icon" id="menu-btn">
+      <i class="fas fa-bars"></i>
+  </div>
+
+  <h1 class="logo">🍴 Campus Canteen</h1>
+
+  <div class="nav-links flex gap-8 font-bold " id="nav-links" >
+      <a href="/HTML/index.html">Home</a>
+      <a href="/HTML/foodHub.html" >Shop</a>
+      <a href="/HTML/blog.html">Blog</a>
+      <a href="/HTML/card.html">About</a>
+     <a href="/HTML/Contact.html">Contact Us</a>
+  </div>
+
+  <button class="btn-open bg-green-500 text-white px-[25px] py-2 rounded-lg text-sm" >
+    Login
+  </button>
+</nav>
+</main>
+
+
+
+<section class="container sproduct my-5 pt-5">
+    <div class="row mt-5">
+        <div class="col-lg-5 col-md-12 col-12">
+            <img class="img-fluid w-100 pb-1" src="/img/add_Ricepork.jpg" alt="Fried Rice">
+
+            <div class="small-img-group">
+             
+                <div class="small-img-col">
+                    <img src="/img/japannoddle.jpg" width="100%" height="180px" class="small-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="/img/sandwich.jpg" width="100%" height="180px"  class="small-img">
+                </div>
+                <div class="small-img-col">
+                    <img src="/img/add_Ricepork.jpg" width="100%" height="180px"  class="small-img">
+                </div>
+            </div>
+        </div>
+
+        <!-- Food Info -->
+        <div class="col-lg-5 col-md-12 col-12">
+            <h6>Home / Rice Dishes</h6>
+            <h3 class="py-4">Special Fried Rice</h3>
+            <h2>$ 3.50</h2>
+            
+            <select class="my-3">
+              <option>Select Serving</option>
+              <option>Small</option>
+              <option>Medium</option>
+              <option>Large</option>
+            </select>
+
+            <input type="number" value="1">
+            
+            <a href="/HTML/test.html" class="buy-btn">
+                <i class="fa-solid fa-cart-plus"></i> Order Now
+            </a>
+
+            <h5 class="font-weight-bold mt-5 mb-3">Food Description</h5>
+            <span>Delicious wok-fried rice cooked with fresh vegetables, egg, and chef’s special seasoning. A student favorite — satisfying, flavorful, and served hot!</span>
+        </div>
+    </div>
+</section>
+
+<!-- Featured Food Section -->
+<section id="feature">
+    <div class="container text-center mt-5 py-5">
+        <h3 class="font-weight-bold">Featured Dishes</h3>
+        <hr>
+        <p>Try our most popular canteen items!</p>
+    </div>
+
+    <div class="row mx-auto container flex items-center justify-between">
+
+
+         <!-- Dish 1 -->
+        <div class="product  ">
+            <img class="img-fluid mb-3 mx-auto" src="/img/donut.jpg" width="100%" >
+          <div class="text-center" >
+               <h5 class="p-name">Noddle</h5> <br>
+            <h4 class="p-price">$3.99</h4> <br>
+            <button class="buy-btn">Order Now</button>
+          </div>
+        </div>
+         
+
+    
+         <!-- Dish 2-->
+        <div class="product  ">
+            <img class="img-fluid mb-3 mx-auto" src="/img/normbanhjok.jpg" width="100%" >
+          <div class="text-center" >
+               <h5 class="p-name">Noddle</h5> <br>
+            <h4 class="p-price">$3.99</h4> <br>
+            <button class="buy-btn">Order Now</button>
+          </div>
+        </div>
+         
+
+      
+         <!-- Dish 3 -->
+        <div class="product  ">
+            <img class="img-fluid mb-3 mx-auto" src="/img/bread.jpg" width="100%" >
+          <div class="text-center" >
+               <h5 class="p-name">Noddle</h5> <br>
+            <h4 class="p-price">$3.99</h4> <br>
+            <button class="buy-btn">Order Now</button>
+          </div>
+        </div>
+         
+
+        <!-- Dish 4 -->
+        <div class="product  ">
+            <img class="img-fluid mb-3 mx-auto" src="/img/noddle.jpg" width="100%" >
+          <div class="text-center" >
+               <h5 class="p-name">Noddle</h5> <br>
+            <h4 class="p-price">$3.99</h4> <br>
+            <button class="buy-btn">Order Now</button>
+          </div>
+        </div>
+         
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="mt-5 py-5">
+    <div class="container text-center">
+        <p>Canteen Food Service © 2025 — Eat Fresh, Stay Healthy!</p>
+    </div>
+</footer>
+
+</body>
+</html>
